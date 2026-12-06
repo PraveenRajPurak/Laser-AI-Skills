@@ -1,0 +1,14 @@
+interface:
+  display_name: Build Cut and Print Files
+  short_description: Match laser cut paths with editable print artwork
+  default_prompt: Use $build-cut-and-print to turn my reference and assembly notes
+    into matching cut SVGs and print artwork.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
