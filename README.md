@@ -25,9 +25,3 @@ A photograph can guide the shape and appearance. Provide a known dimension for s
 ### Model testing
 
 The maintainer reports testing on GPT-6.2 Astra Light, GPT-6.2 Astra Medium, and Gemini Neon. Compatibility with additional models remains to be tested.
-
-## Maintaining the collection
-
-Keep each skill in its own top-level folder with its own `SKILL.md` and any required assets. Track changes to each skill in Git as new laser fabrication workflows are tested.
-
-Before publishing changes, review staged files for customer images, generated artwork, job details, local paths, and secrets. Keep private test inputs and generated files under one of the ignored local folders. On GitHub, set a public-safe Git author name and your account’s GitHub-provided no-reply email before the first commit. Inspect both author and committer details before pushing.
